@@ -1,4 +1,4 @@
-Solu-opt: PPO-Guided Masked-Absorbing Diffusion for Rapid Peptide Solubility Engineering
+# Solu-opt: PPO-Guided Masked-Absorbing Diffusion for Rapid Peptide Solubility Engineering
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 Solu-opt is a property-driven peptide generative framework that integrates masked-absorbing discrete diffusion models with curriculum-based proximal policy optimization (PPO) to enable rapid, controllable solubility modulation of peptide therapeutics and hormones while strictly preserving secondary structures.
 Overview
