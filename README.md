@@ -66,6 +66,12 @@ dependencies:
       - git+https://github.com/NVIDIA/dllogger.git
 ```
 
+### Quick Start
+
+1. Install the environment according to `environment.yaml`.
+2. Download the model weights from the links in `readme_data_and_weight_url.txt`, and replace the corresponding placeholder files.
+3. Run `infering/infering.ipynb` for inference.
+
 ## Citation
 
 If you use Solu-opt in your research, please cite:
@@ -73,7 +79,7 @@ If you use Solu-opt in your research, please cite:
 ```bibtex
 @article{Liao2026Solu-opt,
   title={Solu-opt: PPO-Guided Masked-Absorbing Diffusion for Rapid Peptide Solubility Engineering},
-  author={Liao, Sisheng and Xu, Gang and Li, Jin and Ma, Jianpeng},
+  author={Liao, Sisheng and Hou, Dongyue and Xu, Gang and Li, Jin and Ma, Jianpeng},
   year={2026},
 }
 ```
