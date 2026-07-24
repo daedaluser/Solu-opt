@@ -70,7 +70,11 @@ dependencies:
 
 1. Install the environment according to `environment.yaml`.
 2. Download the model weights from the links in `readme_data_and_weight_url.txt`, and replace the corresponding placeholder files.
-3. Run `infering/infering_single.ipynb` for inference.
+3. Update `infering/test.csv`:
+   - `Sequence`: Your template peptide sequence.
+   - `Secstructure`: Secondary structure predicted by ESMFold + DSSP.
+   - `predicted_probability`: Solubility probability predicted by DeepSoluE.
+4. Run `infering/infering_single.ipynb` for inference. One template peptide generates 1,000 solubility-adjusted variants by default.
 
 ## Citation
 
