@@ -48,7 +48,6 @@ solu-opt/
 ├── results/                           # Monte Carlo validation: raw generated sequences and statistical results
 │   └── ...
 └── esm2_t33_650M_UR50D/             # ESMFold tokenizer vocabulary
-└── vocab.txt
 
 | Directory | Description |
 |-----------|-------------|
