@@ -22,7 +22,7 @@ The framework is rigorously validated through a **comparative Monte Carlo baseli
 - **High Throughput**: Generates optimized peptide variants at ~2.1 seconds per sequence on a single GPU.
 
 ## Project Structure
-solu-opt/
+solu-opt/\n
 ├── training/                          # Pre-training, incremental learning, and PPO training scripts
 │   └── ...
 ├── solu_regression/                   # Solubility probability regression discriminator (SoluReg) implementation
