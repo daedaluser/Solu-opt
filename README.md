@@ -21,6 +21,50 @@ The framework is rigorously validated through a **comparative Monte Carlo baseli
 - **Monte Carlo Validation**: Standardized statistical framework for assessing generative capability boundaries.
 - **High Throughput**: Generates optimized peptide variants at ~2.1 seconds per sequence on a single GPU.
 
+## Project Structure
+
+solu-opt/
+├── training/                          # Pre-training, incremental learning, and PPO training scripts
+│   └── ...
+├── solu_regression/                   # Solubility probability regression discriminator (SoluReg) implementation
+│   └── ...
+├── solu_regression_weights/           # SoluReg model checkpoints
+│   └── ...
+├── models/                            # Solu-opt model implementation
+│   └── ...
+├── models_weights/                    # Solu-opt model checkpoints
+│   └── ...
+├── diffusion/                         # Diffusion framework implementation
+│   └── ...
+├── infering/                          # Inference scripts
+│   ├── infering.ipynb                 # Comparative inference: PPO, incremental, and no-prior-knowledge models
+│   └── ...                            # PPO-only inference
+├── dsspclassifier/                    # DSSP-classifier secondary structure classification discriminator implementation
+│   └── ...
+├── dsspclassifier_weights/            # DSSP-classifier model checkpoints
+│   └── ...
+├── data_incre_1/                      # Incremental learning datasets
+│   └── ...
+├── results/                           # Monte Carlo validation: raw generated sequences and statistical results
+│   └── ...
+└── esm2_t33_650M_UR50D/             # ESMFold tokenizer vocabulary
+└── vocab.txt
+
+| Directory | Description |
+|-----------|-------------|
+| `training/` | Pre-training, incremental learning, and PPO training code |
+| `solu_regression/` | Implementation of the solubility probability regression discriminator (SoluReg) |
+| `solu_regression_weights/` | Model parameters for SoluReg |
+| `models/` | Implementation of the Solu-opt model |
+| `models_weights/` | Model parameters for Solu-opt |
+| `diffusion/` | Diffusion framework implementation |
+| `infering/` | Inference code, including comparative inference (PPO, incremental, and no-prior-knowledge models) and PPO-only inference |
+| `dsspclassifier/` | Implementation of the DSSP-classifier secondary structure classification discriminator |
+| `dsspclassifier_weights/` | Model parameters for DSSP-classifier |
+| `data_incre_1/` | Datasets for incremental learning |
+| `results/` | Raw generated sequences and statistical results from Monte Carlo validation |
+| `esm2_t33_650M_UR50D/` | Tokenizer vocabulary for ESMFold |
+
 ## Installation
 
 ### Environment Setup
