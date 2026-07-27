@@ -22,19 +22,6 @@ The framework is rigorously validated through a **comparative Monte Carlo baseli
 - **High Throughput**: Generates optimized peptide variants at ~2.1 seconds per sequence on a single GPU.
 
 ## Project Structure
-solu-opt
-├── training/                          # Pre-training, incremental learning, and PPO training scripts
-├── solu_regression/                   # Solubility probability regression discriminator (SoluReg) implementation
-├── solu_regression_weights/           # SoluReg model checkpoints
-├── models/                            # Solu-opt model implementation
-├── models_weights/                    # Solu-opt model checkpoints
-├── diffusion/                         # Diffusion framework implementation
-├── infering/                          # Inference scripts
-├── dsspclassifier/                    # DSSP-classifier secondary structure classification discriminator implementation
-├── dsspclassifier_weights/            # DSSP-classifier model checkpoints
-├── data_incre_1/                      # Incremental learning datasets
-├── results/                           # Monte Carlo validation: raw generated sequences and statistical results
-└── esm2_t33_650M_UR50D/             # ESMFold tokenizer vocabulary
 
 | Directory | Description |
 |-----------|-------------|
