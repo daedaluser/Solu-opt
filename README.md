@@ -89,8 +89,8 @@ dependencies:
 2. Download the model weights from the links in `readme_data_and_weight_url.txt`, and replace the corresponding placeholder files.
 3. Update `infering/test.csv`:
    - `Sequence`: Your template peptide sequence.
-   - `Secstructure`: Secondary structure predicted by ESMFold + DSSP.
-   - `predicted_probability`: Solubility probability predicted by DeepSoluE.
+   - `Secstructure`: Secondary structure predicted by ESMFold + DSSP. Use the notebook `esmfold_dssp_infering.ipynb` from the [`esmfold_and_dssp`](https://github.com/daedaluser/esmfold_and_dssp) repository to perform secondary structure prediction on individual peptide chains.
+   - `predicted_probability`: Solubility probability predicted by DeepSoluE.  Use the [`DeepSoluE`](https://github.com/daedaluser/DeepSoluE) repository to predict solubility probability for individual peptide chains.
 4. Run `infering/infering_single.ipynb` for inference. One template peptide generates 1,000 solubility-adjusted variants by default.
 
 ## Citation
