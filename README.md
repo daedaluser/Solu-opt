@@ -4,6 +4,8 @@
 
 Solu-opt is a property-driven peptide generative framework that integrates **masked-absorbing discrete diffusion models** with **curriculum-based proximal policy optimization (PPO)** to enable rapid, controllable solubility modulation of peptide therapeutics and hormones while strictly preserving secondary structures.
 
+![workflow](Solu-opt/workflow.tif)
+
 ## Overview
 
 Beyond target binding affinity, critical physicochemical properties—such as solubility, thermostability, and aggregation propensity—must be simultaneously optimized to ensure manufacturability, formulation viability, and therapeutic efficacy. Solu-opt addresses this challenge through a self-contained two-stage training paradigm:
